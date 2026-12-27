@@ -1,0 +1,216 @@
+{
+ "headline": {
+  "n_models": 15,
+  "n_jobs": 3,
+  "seeds": {
+   "monomer": "270001",
+   "complex": "270002",
+   "decoy": "270003"
+  },
+  "template_records_in_af3_models": 0,
+  "monomer_ptm": [
+   0.7,
+   0.7
+  ],
+  "monomer_plddt_allatom": [
+   82.35,
+   83.3
+  ],
+  "monomer_plddt_ca": [
+   87.21,
+   88.14
+  ],
+  "monomer_tm_afdb_core": [
+   0.792,
+   0.823
+  ],
+  "monomer_tm_1KX5_C": [
+   [
+    0.737,
+    0.777
+   ],
+   [
+    0.624,
+    0.653
+   ]
+  ],
+  "monomer_tm_1KX5_D_H2B": [
+   0.616,
+   0.648
+  ],
+  "monomer_tm_1KX5_B_H4": [
+   0.57,
+   0.611
+  ],
+  "monomer_tm_1KX5_A_H3": [
+   0.591,
+   0.599
+  ],
+  "monomer_h2a_top_gap": [
+   0.089,
+   0.161
+  ],
+  "afdb_reference_tm_1KX5_C": 0.811,
+  "complex_iptm": [
+   0.78,
+   0.79
+  ],
+  "complex_ptm": [
+   0.74,
+   0.75
+  ],
+  "complex_pae_min_A_to_B": [
+   0.81,
+   0.82
+  ],
+  "complex_pae_min_B_to_A": [
+   0.85,
+   0.87
+  ],
+  "complex_interface_pairs": [
+   155.0,
+   161.0
+  ],
+  "complex_iface_res_A": [
+   52.0,
+   54.0
+  ],
+  "complex_iface_res_B": [
+   59.0,
+   62.0
+  ],
+  "complex_plddt_allatom_A": [
+   83.78,
+   84.42
+  ],
+  "complex_plddt_allatom_B": [
+   76.18,
+   76.5
+  ],
+  "complex_tm_AB_vs_CD": [
+   [
+    0.759,
+    0.766
+   ],
+   [
+    0.706,
+    0.712
+   ]
+  ],
+  "complex_tm_AB_vs_CD_rmsd": [
+   2.14,
+   2.3
+  ],
+  "complex_tm_chainA_vs_C": [
+   0.772,
+   0.783
+  ],
+  "complex_tm_chainB_vs_D": [
+   0.701,
+   0.71
+  ],
+  "complex_has_clash_zero_5of5": true,
+  "monomer_has_clash_zero_5of5": true,
+  "kx_concordance_overlap_C": [
+   45.0,
+   46.0
+  ],
+  "kx_concordance_overlap_D": [
+   56.0,
+   58.0
+  ],
+  "plddt_shift_complex_minus_monomer": {
+   "allatom": [
+    1.63,
+    1.56,
+    1.52,
+    1.16,
+    0.48
+   ],
+   "ca": [
+    0.83,
+    0.81,
+    0.63,
+    0.34,
+    -0.23
+   ]
+  },
+  "decoy_iptm": [
+   0.14,
+   0.23
+  ],
+  "decoy_ptm": [
+   0.31,
+   0.36
+  ],
+  "decoy_pae_min_A_to_B": [
+   9.87,
+   12.03
+  ],
+  "decoy_pae_min_B_to_A": [
+   9.58,
+   11.17
+  ],
+  "decoy_plddt_allatom_A": [
+   35.1,
+   39.44
+  ],
+  "decoy_plddt_allatom_B": [
+   52.48,
+   56.81
+  ],
+  "decoy_interface_pairs": [
+   59.0,
+   121.0
+  ],
+  "decoy_tm_AB_vs_CD": [
+   [
+    0.396,
+    0.506
+   ],
+   [
+    0.37,
+    0.473
+   ]
+  ],
+  "decoy_tm_AB_vs_CD_rmsd": [
+   3.4,
+   4.28
+  ],
+  "decoy_sequence": {
+   "length": 106,
+   "identical_positions_to_true_core": 7,
+   "identity_pct": 6.6,
+   "same_composition": true,
+   "E1_fixed": true
+  },
+  "separation_complex_vs_decoy": {
+   "iptm_gap": [
+    0.55,
+    0.65
+   ],
+   "ptm_gap": [
+    0.38,
+    0.44
+   ],
+   "pae_min_A_to_B_gap": [
+    -11.22,
+    9.05
+   ],
+   "plddt_allatom_A_gap": [
+    44.34,
+    49.32
+   ],
+   "tm_AB_vs_CD_query_gap": [
+    0.253,
+    0.37
+   ]
+  }
+ },
+ "sha256": {
+  "af3_15model_table.csv": "55e3671ed951b92125ca3753728e37160a22ffd03320f65a6842947f998ca5c9",
+  "af3_15model_table.json": "f3793cd7efddb18ee2e6641c23f4addbf3bd45dc9e16acda2e268c2a12fcc679",
+  "af3_summary.json": "a5ba8c73d2ad0d6c1bc41470bf8d14df856977997cc63442762947aeb5e0e83b"
+ },
+ "metric_definitions": "see docstring of scripts/01_analyze_af3_15models.py"
+}

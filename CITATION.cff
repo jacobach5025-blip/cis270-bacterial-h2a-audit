@@ -1,0 +1,121 @@
+# 업데이트: 2026-12-27 16:15 KST
+# Status: local build pending release / DOI pending (no push, no Release, no Zenodo record yet)
+cff-version: 1.2.0
+message: "If you use this manuscript, dataset or code, please cite this record and the prior work it builds on (Claude Conjecture #270, Version 1, 2026-12-17, https://conjectures.claude.com/genome-gazing/270; NCBI RefSeq WP_090445769.1; AlphaFold DB AF-A0A1I2WKQ9-F1 v6; PDB 1KX5; GenBank CFAFJS010000015.1). This v1.0.0 is a local build pending release / DOI pending."
+type: software
+title: "Template-free AlphaFold 3 audit of a deep-sea bacterial CIS histone H2A fusion (Claude Conjecture #270): AFDB template circularity, a 15-model AF3 test (monomer 106 aa, H2A-H2B complex and a composition-matched shuffled decoy), and a scoped prior-audit ledger"
+abstract: >-
+  Independent computational audit of Claude Conjecture #270 (A deep-sea bacterium may load its contractile
+  injection system with a histone H2A fusion protein; Version 1, 2026-12-17T16:21:40Z, status conjecture/Open).
+  Phase 1 re-verifies, from primary records: the conjecture page record; a scoped prior-audit ledger (0 dedicated
+  prior audits in the searched public indexes, 2026-12-27; X not searched; not a priority claim); UniProtKB
+  A0A1I2WKQ9 is Inactive/DELETED (UniParc UPI0008EF530F) while RefSeq WP_090445769.1 is active and 100 %
+  identical to the 654-aa AlphaFold DB sequence (Duganella sp. CF458, taxid 1884368); the AlphaFold DB v6 model
+  AF-A0A1I2WKQ9-F1 (549-654 mean pLDDT 79.21; global 51.38) was built from FOUR H2A/macroH2A templates -
+  1ID3 C (HISTONE H2A.1, P04911), 1U35 G (H2A family/macroH2A, O75367), 5Z23 C (Histone H2A type 1-B/E, P04908)
+  and 2F8N G (Core histone macro-H2A.1, O75367) - so its TM 0.811/0.678 to PDB 1KX5 chain C (H2A; RMSD 2.12 A,
+  95 aligned) is CIRCULAR evidence; sequence and profiles still support a genuine H2A core (106 aa 549-654;
+  52/86 = 60.5 % identity to Xenopus H2A P06897; PF00125 Histone 27.8 with gathering 26.4; no PF16211 or PF00808
+  hit; PF13699 eCIS_core 102.2); the sediment contig CFAFJS010000015.1 is 52,488 bp (GCA_983167995.1, PRJEB73266),
+  its TPA record has no CDS features and Pyrodigal calls 35 ORFs all on the + strand; cargo genes gene29
+  (39631-41685, 684 aa), gene30 (41761-43821, 686 aa) and gene31 (43879-46566, 895 aa) all carry PF13699
+  (36.1/36.3/36.3), gene30 carries PF00125 at 594-662 (32.1), N-terminal 200-aa identity is 58.8-63.6 %, GC3 is
+  0.3115; tube PF19266 166.4, baseplate V PF04717 66.4, gp25 PF04965 61.5, tape measure PF19268 314.0 and AAA+
+  PF00004 137.3 are detected, sheath PF04984 is sub-gathering (26.2 < 31.4), spike/wedge/CIS-ATPase profiles and
+  tail-fibre profiles are not detected. Phase 2: THREE template-free AlphaFold Server (AF3) jobs x 5 models =
+  15 models, all useStructureTemplate: false, 0 template records, no templates/ directory, msas/ present:
+  (1) MONO CIS270_duganella_h2a_core_monomer, seed 270001, A = 106 aa (pTM 0.70, has_clash 0; all-atom pLDDT
+  82.35-83.30, CA 87.21-88.14; TM vs AFDB 549-654 0.792-0.823; TM vs 1KX5 C 0.737-0.777 / 0.624-0.653, m0 -0.074
+  vs AFDB 0.811; vs H2B 0.616-0.648, H4 0.570-0.611, H3 0.591-0.599; H2A top in 5/5, gap +0.089 to +0.161);
+  (2) COMPLEX CIS270_duganella_h2a_core_xenh2b_complex, seed 270002, 106 aa + Xenopus H2B P02281 126 aa
+  (ipTM 0.78-0.79, pTM 0.74-0.75, chain pTM A 0.72 / B 0.66, has_clash 0; PAE min A->B 0.81-0.82 A, B->A
+  0.85-0.87 A; 155-161 contact pairs <=4.5 A; interface residues A 52-54, B 59-62; 5/5 core 51 A + 58 B, 150 pairs;
+  all-atom pLDDT A 83.78-84.42 (vs monomer +0.48 to +1.63, 5/5), B 76.18-76.50; TM A vs C 0.772-0.783, B vs D
+  0.701-0.710, AB vs 1KX5 C+D 0.759-0.766 / 0.706-0.712 (RMSD 2.14-2.30 A, 189-190 aligned); 45-46 of 55 1KX5
+  H2A and 56-58 of 58 H2B crystal interface residues recovered); (3) DECOY CIS270_h2a_shuffled_xenh2b_decoy,
+  seed 270003, composition-matched shuffled H2A (E1 fixed, same amino-acid composition, 7/106 = 6.6 % identity)
+  + same Xenopus H2B (ipTM 0.14-0.23, pTM 0.31-0.36, PAE min A->B 9.87-12.03 A / B->A 9.58-11.17 A, all-atom
+  pLDDT A 35.10-39.44 / B 52.48-56.81, unfolded; TM AB vs 1KX5 C+D 0.396-0.506 / 0.370-0.473, RMSD 3.40-4.28 A;
+      59-121 non-specific contact pairs despite unfolding, so contact count alone misleads; ipTM gap vs complex
+  +0.55 to +0.65). NOT claimed: cargo loading, H2B binding in vivo, chromatin action or CIS function (in vitro and
+  in vivo untested); specificity against a FOLDED non-H2A histone-fold control (H3/H4/bacterial histone; the
+  shuffled decoy is unfolded and is not that control); reproduction of the conjecture's large-scale statistics
+  (94 relatives / 9 H2A cores / 3 phyla; 66,725,340 AFDB chains / 4,528 C-terminal DUF4157 screen; 7-core surface
+  conservation; clam-shell copies; read-pair bridging); independence of the five models of a job (single seed
+  each); removal of parametric memory by useStructureTemplate: false. A local preprint build pending release /
+  DOI pending; no wet-lab data; not peer reviewed; not medical advice.
+authors:
+  - name: "Gilboda (@gilboda1), Ph.D."
+    alias: gilboda1
+    orcid: "https://orcid.org/0009-0007-7658-6561"
+    affiliation: "Independent researcher"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: "MIT"
+license-url: "https://opensource.org/licenses/MIT"
+keywords:
+  - Claude Conjecture 270
+  - eCIS
+  - DUF4157
+  - PF13699
+  - histone H2A
+  - PF00125
+  - A0A1I2WKQ9
+  - WP_090445769.1
+  - CFAFJS010000015.1
+  - gene30
+  - AlphaFold DB
+  - template circularity
+  - 1KX5
+  - AlphaFold Server
+  - AlphaFold 3
+  - template-free
+  - useStructureTemplate
+  - monomer
+  - H2A-H2B dimer
+  - shuffled decoy
+  - negative control
+  - ipTM
+  - PAE
+  - pLDDT
+  - TM-align
+references:
+  - type: article
+    title: "Claude Conjectures — Conjecture #270: A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein (Version 1, 2026-12-17)"
+    authors:
+      - name: "Anthropic"
+    year: 2026
+    url: "https://conjectures.claude.com/genome-gazing/270"
+  - type: article
+    title: "Accurate structure prediction of biomolecular interactions with AlphaFold 3"
+    authors:
+      - name: "Abramson, J."
+    journal: "Nature"
+    volume: 630
+    start: 493
+    end: 500
+    year: 2024
+  - type: article
+    title: "Crystal structure of the nucleosome core particle at 2.8 A resolution"
+    authors:
+      - name: "Luger, K."
+      - name: "Mader, A.W."
+      - name: "Richmond, R.K."
+      - name: "Sargent, D.F."
+      - name: "Richmond, T.J."
+    journal: "Nature"
+    volume: 389
+    start: 251
+    end: 260
+    year: 1997
+  - type: article
+    title: "TM-align: a protein structure alignment algorithm based on the TM-score"
+    authors:
+      - name: "Zhang, Y."
+      - name: "Skolnick, J."
+    journal: "Nucleic Acids Research"
+    volume: 33
+    start: 2302
+    end: 2309
+    year: 2005
+# 업데이트: 2026-12-27 16:15 KST · local build pending release / DOI pending · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

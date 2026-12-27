@@ -1,0 +1,64 @@
+{
+ "generated": "2026-12-27",
+ "updated": "updates: 2026-12-27 16:15 KST",
+ "executed_jobs": [
+  {
+   "file": "CIS270_duganella_h2a_core_monomer.json",
+   "name": "CIS270_duganella_h2a_core_monomer",
+   "seed": "270001",
+   "chains": [
+    {
+     "label": "A0A1I2WKQ9 549-654 Duganella H2A core",
+     "length": 106,
+     "sha256": "ad8ce01056f190f18d8904a40ef5c879d8a8f617423793672519c87b2e65c08f"
+    }
+   ],
+   "models": 5,
+   "status": "executed"
+  },
+  {
+   "file": "CIS270_duganella_h2a_core_xenh2b_complex.json",
+   "name": "CIS270_duganella_h2a_core_xenh2b_complex",
+   "seed": "270002",
+   "chains": [
+    {
+     "label": "A0A1I2WKQ9 549-654 Duganella H2A core",
+     "length": 106,
+     "sha256": "ad8ce01056f190f18d8904a40ef5c879d8a8f617423793672519c87b2e65c08f"
+    },
+    {
+     "label": "Xenopus H2B P02281",
+     "length": 126,
+     "sha256": "e37dcc2a1d614b126604de83091a451b49b5b11484b244f2764e58038a3bf0ac"
+    }
+   ],
+   "models": 5,
+   "status": "executed"
+  },
+  {
+   "file": "CIS270_h2a_shuffled_xenh2b_decoy.json",
+   "name": "CIS270_h2a_shuffled_xenh2b_decoy",
+   "seed": "270003",
+   "chains": [
+    {
+     "label": "shuffled H2A decoy (same composition, E1 fixed, 7/106 identity)",
+     "length": 106,
+     "sha256": "9a19841e2288a895f0f1d5dec6f318c04990f0d62ee87d38cae0adb8c58c0784"
+    },
+    {
+     "label": "Xenopus H2B P02281",
+     "length": 126,
+     "sha256": "e37dcc2a1d614b126604de83091a451b49b5b11484b244f2764e58038a3bf0ac"
+    }
+   ],
+   "models": 5,
+   "status": "executed",
+   "note": "composition-matched negative control; NOT a folded non-H2A histone-fold control"
+  }
+ ],
+ "prepared_not_run": [
+  "CIS270_duganella_full_length_monomer.json",
+  "CIS270_sediment_gene30_full_length_monomer.json"
+ ],
+ "template_free": "all proteinChain entries useStructureTemplate: false; 0 template records in 15 model CIFs; no templates/ dir; msas/ present in all 3 jobs"
+}

@@ -1,0 +1,85 @@
+{
+ "generated": "2026-12-27",
+ "updated": "updates: 2026-12-27 16:15 KST",
+ "source_accessions": {
+  "A0A1I2WKQ9": {
+   "uniprot_status": "Inactive / DELETED ('Not part of a reference proteome')",
+   "uniParc": "UPI0008EF530F",
+   "refseq_active": "WP_090445769.1",
+   "organism": "Duganella sp. CF458 (taxid 1884368)",
+   "length": 654,
+   "sha256": "ffb5c87018a0e194ead11e9d0bb337cd0c55641bfb269ef886464c5f8e05a1b0"
+  },
+  "CFAFJS010000015.1": {
+   "contig_bp": 52488,
+   "assembly": "GCA_983167995.1",
+   "bioproject": "PRJEB73266",
+   "gene30_coords_1based": [
+    41761,
+    43821
+   ],
+   "gene30_aa": 686,
+   "sha256": "d6e8c77b7a57bd9a2f4db716ea2d7b71fd47e89074619b7703607d6523033b85"
+  },
+  "Xenopus_H2B_P02281": {
+   "length": 126,
+   "sha256": "e37dcc2a1d614b126604de83091a451b49b5b11484b244f2764e58038a3bf0ac"
+  }
+ },
+ "sequences_run": [
+  {
+   "job": "CIS270_duganella_h2a_core_monomer",
+   "seed": "270001",
+   "chain": "A",
+   "label": "A0A1I2WKQ9 549-654 (106 aa)",
+   "length": 106,
+   "sha256": "ad8ce01056f190f18d8904a40ef5c879d8a8f617423793672519c87b2e65c08f"
+  },
+  {
+   "job": "CIS270_duganella_h2a_core_xenh2b_complex",
+   "seed": "270002",
+   "chain": "A",
+   "label": "A0A1I2WKQ9 549-654 (106 aa)",
+   "length": 106,
+   "sha256": "ad8ce01056f190f18d8904a40ef5c879d8a8f617423793672519c87b2e65c08f"
+  },
+  {
+   "job": "CIS270_duganella_h2a_core_xenh2b_complex",
+   "seed": "270002",
+   "chain": "B",
+   "label": "Xenopus laevis H2B P02281 (126 aa)",
+   "length": 126,
+   "sha256": "e37dcc2a1d614b126604de83091a451b49b5b11484b244f2764e58038a3bf0ac"
+  },
+  {
+   "job": "CIS270_h2a_shuffled_xenh2b_decoy",
+   "seed": "270003",
+   "chain": "A",
+   "label": "composition-matched shuffled H2A decoy (E1 fixed; 7/106 = 6.6% identity to true core)",
+   "length": 106,
+   "sha256": "9a19841e2288a895f0f1d5dec6f318c04990f0d62ee87d38cae0adb8c58c0784",
+   "same_composition_as_true_core": true,
+   "identity_positions": 7
+  },
+  {
+   "job": "CIS270_h2a_shuffled_xenh2b_decoy",
+   "seed": "270003",
+   "chain": "B",
+   "label": "Xenopus laevis H2B P02281 (126 aa; identical to complex job)",
+   "length": 126,
+   "sha256": "e37dcc2a1d614b126604de83091a451b49b5b11484b244f2764e58038a3bf0ac"
+  }
+ ],
+ "prepared_not_run": [
+  {
+   "file": "CIS270_duganella_full_length_monomer.json",
+   "seed": "270003 (research manifest; not submitted)",
+   "length": 654
+  },
+  {
+   "file": "CIS270_sediment_gene30_full_length_monomer.json",
+   "seed": "270004",
+   "length": 686
+  }
+ ]
+}

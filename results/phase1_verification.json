@@ -1,0 +1,1026 @@
+{
+ "conjecture": {
+  "id": "270",
+  "version": 1,
+  "status": "conjecture",
+  "released_at": "2026-12-17T16:21:40Z",
+  "content_sha256": "d18951086a9534d358b17b915ca0f70fcd14eddf8db51175dedfdd4c8c8a7449",
+  "title": "A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein",
+  "url": "https://conjectures.claude.com/genome-gazing/270"
+ },
+ "prior_audit_ledger": {
+  "checked_at_kst": "2026-12-27 14:50 KST",
+  "verdict": "전담 선행 감사 0팀 (공개 인덱스 기준). #270/H2A/eCIS 주제의 전담 감사·프리프린트·저장소·블로그 없음. 270건 전체 메타/workbench 감사만 존재.",
+  "site_state": {
+   "url": "https://conjectures.claude.com/genome-gazing/270",
+   "version": 1,
+   "status": "conjecture",
+   "first_released_at": "2026-12-17T16:21:40Z",
+   "status_changed_at": null,
+   "is_work_active": false,
+   "note": "index entry 없음 is_work_active -> Open(Apply for a grant); versions[0].note 공백",
+   "content_sha256": "d18951086a9534d358b17b915ca0f70fcd14eddf8db51175dedfdd4c8c8a7449",
+   "blocks": {
+    "supporting_evidence": 4,
+    "followup_questions": 2,
+    "references": 12,
+    "data_blocks": 8,
+    "topics": 23,
+    "total_blocks": 17
+   }
+  },
+  "n_sources": 8,
+  "sources": [
+   {
+    "source": "zenodo",
+    "result": "36건 제목·설명 검색: #270/H2A/histone/contractile/A0A1I2WKQ9/CFAFJS010000015/ERZ23498432 전담 감사 0건. \"270\" 문자열은 4건의 270건 전체 메타·에세이·리스트 레코드에만 등장(전담 아님)."
+   },
+   {
+    "source": "github",
+    "result": "특정 쿼리(A0A1I2WKQ9, contig, histone H2A CIS, bacterial H2A fusion, H2A eCIS) 0건. \"270\" 포함 저장소는 전부 270건 전체 번역·메타 감사·workbench(math/translation 포함)로 전담 감사 아님. issue 검색은 #270·A0A1I2WKQ9 관련 0건(단순 \"270\" 이슈 번호 다수)."
+   },
+   {
+    "source": "europe_pmc",
+    "result": "Claude Conjecture 전체 1건(Liu H. review preprint 10.20944/preprints202612.2314.v1)뿐 #270 전담 0. A0A1I2WKQ9/CFAFJS010000015/ERZ23498432/WP_090445769/histone H2A+contractile injection system 모두 0. DUF4157+histone 1건은 무관(2022 eLife T6SS effector)."
+   },
+   {
+    "source": "openalex",
+    "result": "전용 #270 감사 0. 상위에는 270건 전체 메타 감사(Saluca), 리뷰(Liu), scoring protocol(OSF efmr8), leaderboard(Pinho)만; A0A1I2WKQ9/ERZ 0건."
+   },
+   {
+    "source": "crossref",
+    "result": "A0A1I2WKQ9/ERZ 0건. Claude Conjecture 270 검색 상위에 Liu review preprint 1건 외 전담 감사 없음. 일반 histone/eCIS 검색은 기존 문헌만."
+   },
+   {
+    "source": "postprint",
+    "result": "eCIS 구조·PVC·signal peptide·machine-learning toxin 관련 기존 논문만 반환; #270 전담 감사 0."
+   },
+   {
+    "source": "general_web",
+    "result": "atomgrants.com 제3자 그랜트 목록(Anthropic Exploration Grant)만 확인; LessWrong 270건 해설·Anthropic 원 논문/소개 외 #270 감사 0."
+   },
+   {
+    "source": "hub_snapshots",
+    "result": null
+   }
+  ],
+  "meta_audits_not_counted": [
+   "Saluca Labs conjectures-audit (Zenodo 25407497/25407498; metadata-only, 270건 전수)",
+   "Liu H. From 270 Claude Conjectures to Eight Questions for Cancer Genetics (preprint, review)",
+   "Pinho leaderboard (Zenodo 25508590; 100 audited, #270 absent)",
+   "LBD-Literature-Based-Discovery/conjecture-lab (workbench, 1,620 micro-tasks)",
+   "marcguerin777/lunar-audit-270-conjectures (270-catalogue audit)",
+   "xubocheng/claude-conjectures, ww20hust/genome-gazing-companion etc (translation/catalogue)"
+  ],
+  "limitations": [
+   "공개 인덱스·API 기준이며 비공개 Slack/Discord·비공개 프리프린트·X/Bluesky 댓글은 미검색.",
+   "Zenodo live API 403으로 11:40 KST 스냅샷 36건을 사용.",
+   "270건 전체 메타/workbench 감사는 전담 감사로 세지 않았으나, 그 안에 #270 관련 언급이 있을 가능성은 배제하지 않음."
+  ]
+ },
+ "accession": {
+  "primary": "A0A1I2WKQ9",
+  "uniprot_entryType": "Inactive",
+  "inactiveReason": {
+   "inactiveReasonType": "DELETED",
+   "deletedReason": "Not part of a reference proteome"
+  },
+  "uniParc": "UPI0008EF530F",
+  "refseq": [
+   {
+    "id": "WP_090445769",
+    "version": 1,
+    "active": true,
+    "accession": "WP_090445769.1",
+    "organism": "Duganella sp. CF458",
+    "proteinName": "eCIS core domain-containing protein"
+   }
+  ],
+  "refseq_sequence_length": 654,
+  "afdb_sequence_length": 654,
+  "afdb_eq_refseq_identical": true,
+  "sequence_sha256": "ffb5c87018a0e194ead11e9d0bb337cd0c55641bfb269ef886464c5f8e05a1b0",
+  "core_549_654": "EANLADPAPPPPAAVATRSARAGLVFPVGRLHRRLGAHTGVRVQPGAAVYLGGVMEYLTAELLELAGNEVAFDQRQRIDPSHLRKALYGDEELRDLLEDVLNKQDQ",
+  "core_length": 106,
+  "core_sha256": "ad8ce01056f190f18d8904a40ef5c879d8a8f617423793672519c87b2e65c08f"
+ },
+ "afdb": {
+  "latestVersion": 6,
+  "modelCreatedDate": "2022-06-01T00:00:00Z",
+  "sequenceVersionDate": "2017-11-22T00:00:00Z",
+  "globalMetricValue": 51.38,
+  "fractions": {
+   "veryLow": 0.622,
+   "low": 0.11,
+   "confident": 0.19,
+   "veryHigh": 0.078
+  },
+  "cif_bytes": 609223,
+  "cif_sha256": "f43333cc8050845b36506c3745e1f0df3cabfd284a6462387311ea365c9bddbb",
+  "plddt_mean": {
+   "1_654": 51.38,
+   "1_548": 45.99,
+   "549_654": 79.21,
+   "557_654": 82.63,
+   "200_500": 39.95
+  },
+  "n_template_details": 4,
+  "n_template_ref_db": 4,
+  "templates": [
+   {
+    "ordinal": 1,
+    "target_asym_id": "A",
+    "pdb": "1ID3",
+    "chain": "C",
+    "template_origin": "\"reference",
+    "description": "HISTONE H2A.1",
+    "uniprot": "P04911",
+    "context": "yeast nucleosome core H2A"
+   },
+   {
+    "ordinal": 2,
+    "target_asym_id": "A",
+    "pdb": "1U35",
+    "chain": "G",
+    "template_origin": "\"reference",
+    "description": "H2A histone family / macroH2A",
+    "uniprot": "O75367",
+    "context": "macroH2A histone domain nucleosome"
+   },
+   {
+    "ordinal": 3,
+    "target_asym_id": "A",
+    "pdb": "5Z23",
+    "chain": "C",
+    "template_origin": "\"reference",
+    "description": "Histone H2A type 1-B/E",
+    "uniprot": "P04908",
+    "context": "human nucleosome H2A"
+   },
+   {
+    "ordinal": 4,
+    "target_asym_id": "A",
+    "pdb": "2F8N",
+    "chain": "G",
+    "template_origin": "\"reference",
+    "description": "Core histone macro-H2A.1",
+    "uniprot": "O75367",
+    "context": "hybrid macroH2A nucleosome"
+   }
+  ]
+ },
+ "afdb_tm_align_549_654_vs_1KX5": [
+  {
+   "tm_norm_model": 0.811,
+   "tm_norm_target": 0.678,
+   "rmsd": 2.12,
+   "aligned_residues": 95,
+   "chain": "C",
+   "label": "H2A C",
+   "target_length": 128
+  },
+  {
+   "tm_norm_model": 0.824,
+   "tm_norm_target": 0.688,
+   "rmsd": 2.05,
+   "aligned_residues": 96,
+   "chain": "G",
+   "label": "H2A G",
+   "target_length": 128
+  },
+  {
+   "tm_norm_model": 0.619,
+   "tm_norm_target": 0.554,
+   "rmsd": 2.88,
+   "aligned_residues": 89,
+   "chain": "D",
+   "label": "H2B D",
+   "target_length": 122
+  },
+  {
+   "tm_norm_model": 0.612,
+   "tm_norm_target": 0.548,
+   "rmsd": 3.42,
+   "aligned_residues": 93,
+   "chain": "H",
+   "label": "H2B H",
+   "target_length": 122
+  },
+  {
+   "tm_norm_model": 0.572,
+   "tm_norm_target": 0.464,
+   "rmsd": 2.12,
+   "aligned_residues": 73,
+   "chain": "A",
+   "label": "H3 A",
+   "target_length": 135
+  },
+  {
+   "tm_norm_model": 0.573,
+   "tm_norm_target": 0.465,
+   "rmsd": 2.14,
+   "aligned_residues": 73,
+   "chain": "E",
+   "label": "H3 E",
+   "target_length": 135
+  },
+  {
+   "tm_norm_model": 0.581,
+   "tm_norm_target": 0.598,
+   "rmsd": 3.54,
+   "aligned_residues": 88,
+   "chain": "B",
+   "label": "H4 B",
+   "target_length": 102
+  },
+  {
+   "tm_norm_model": 0.546,
+   "tm_norm_target": 0.563,
+   "rmsd": 2.98,
+   "aligned_residues": 77,
+   "chain": "F",
+   "label": "H4 F",
+   "target_length": 102
+  }
+ ],
+ "core_vs_histones_identity_local": {
+  "P06897_XenH2A": {
+   "matches": 52,
+   "aligned_columns": 86,
+   "identity_pct": 60.5,
+   "score": 223.5
+  },
+  "P04908_HsH2A": {
+   "matches": 51,
+   "aligned_columns": 83,
+   "identity_pct": 61.4,
+   "score": 224.5
+  },
+  "P0C0S5_HsH2AZ": {
+   "matches": 51,
+   "aligned_columns": 90,
+   "identity_pct": 56.7,
+   "score": 217.5
+  },
+  "P33778_HsH2B": {
+   "matches": 29,
+   "aligned_columns": 82,
+   "identity_pct": 35.4,
+   "score": 64.5
+  },
+  "P68431_HsH3": {
+   "matches": 31,
+   "aligned_columns": 75,
+   "identity_pct": 41.3,
+   "score": 71.0
+  },
+  "P62805_HsH4": {
+   "matches": 25,
+   "aligned_columns": 64,
+   "identity_pct": 39.1,
+   "score": 59.5
+  },
+  "P48781_HMf1": {
+   "matches": 21,
+   "aligned_columns": 61,
+   "identity_pct": 34.4,
+   "score": 76.0
+  }
+ },
+ "hmm_scan": {
+  "PF00125": {
+   "hmm": "PF00125.31",
+   "name": "Histone",
+   "gathering": 26.4,
+   "hits": [
+    {
+     "seq": "P68431_HsH3",
+     "score": 134.8,
+     "evalue": 4.331861427808442e-43,
+     "above_gathering": true,
+     "domains": [
+      [
+       44,
+       131
+      ]
+     ]
+    },
+    {
+     "seq": "P33778_HsH2B",
+     "score": 87.2,
+     "evalue": 3.221580402799171e-28,
+     "above_gathering": true,
+     "domains": [
+      [
+       20,
+       101
+      ]
+     ]
+    },
+    {
+     "seq": "P0C0S5_HsH2AZ",
+     "score": 71.1,
+     "evalue": 3.3527386973812383e-23,
+     "above_gathering": true,
+     "domains": [
+      [
+       9,
+       93
+      ]
+     ]
+    },
+    {
+     "seq": "P04908_HsH2A",
+     "score": 60.1,
+     "evalue": 9.209142866578936e-20,
+     "above_gathering": true,
+     "domains": [
+      [
+       7,
+       89
+      ]
+     ]
+    },
+    {
+     "seq": "P06897_XenH2A",
+     "score": 59.1,
+     "evalue": 1.9015137247517506e-19,
+     "above_gathering": true,
+     "domains": [
+      [
+       7,
+       89
+      ]
+     ]
+    },
+    {
+     "seq": "P48781_HMf1",
+     "score": 48.6,
+     "evalue": 3.5005429806473493e-16,
+     "above_gathering": true,
+     "domains": [
+      [
+       4,
+       66
+      ]
+     ]
+    },
+    {
+     "seq": "AF_A0A1I2WKQ9",
+     "score": 27.8,
+     "evalue": 1.0747176068561852e-09,
+     "above_gathering": true,
+     "domains": [
+      [
+       567,
+       636
+      ]
+     ]
+    },
+    {
+     "seq": "P62805_HsH4",
+     "score": 23.7,
+     "evalue": 2.1201558057054496e-08,
+     "above_gathering": false,
+     "domains": [
+      [
+       58,
+       92
+      ]
+     ]
+    }
+   ]
+  },
+  "PF16211": {
+   "hmm": "PF16211.12",
+   "name": "Histone_H2A_C",
+   "gathering": 20.0,
+   "hits": [
+    {
+     "seq": "P06897_XenH2A",
+     "score": 73.1,
+     "evalue": 4.717588268270604e-24,
+     "above_gathering": true,
+     "domains": [
+      [
+       92,
+       125
+      ]
+     ]
+    },
+    {
+     "seq": "P04908_HsH2A",
+     "score": 71.2,
+     "evalue": 1.844139273227873e-23,
+     "above_gathering": true,
+     "domains": [
+      [
+       92,
+       126
+      ]
+     ]
+    },
+    {
+     "seq": "P0C0S5_HsH2AZ",
+     "score": 48.9,
+     "evalue": 1.7649927025845013e-16,
+     "above_gathering": true,
+     "domains": [
+      [
+       95,
+       126
+      ]
+     ]
+    }
+   ]
+  },
+  "PF00808": {
+   "hmm": "PF00808.31",
+   "name": "CBFD_NFYB_HMF",
+   "gathering": 21.4,
+   "hits": [
+    {
+     "seq": "P48781_HMf1",
+     "score": 77.5,
+     "evalue": 3.057825861801436e-25,
+     "above_gathering": true,
+     "domains": [
+      [
+       3,
+       64
+      ]
+     ]
+    },
+    {
+     "seq": "P33778_HsH2B",
+     "score": 28.6,
+     "evalue": 5.574813161387102e-10,
+     "above_gathering": true,
+     "domains": [
+      [
+       16,
+       25
+      ],
+      [
+       42,
+       99
+      ]
+     ]
+    },
+    {
+     "seq": "P06897_XenH2A",
+     "score": 24.9,
+     "evalue": 7.98499100842753e-09,
+     "above_gathering": true,
+     "domains": [
+      [
+       25,
+       88
+      ]
+     ]
+    },
+    {
+     "seq": "P04908_HsH2A",
+     "score": 22.7,
+     "evalue": 3.9985537247685966e-08,
+     "above_gathering": true,
+     "domains": [
+      [
+       25,
+       88
+      ]
+     ]
+    },
+    {
+     "seq": "P68431_HsH3",
+     "score": 21.3,
+     "evalue": 1.0820872813074027e-07,
+     "above_gathering": false,
+     "domains": [
+      [
+       65,
+       128
+      ]
+     ]
+    },
+    {
+     "seq": "P62805_HsH4",
+     "score": 20.3,
+     "evalue": 2.148420088736582e-07,
+     "above_gathering": false,
+     "domains": [
+      [
+       58,
+       91
+      ]
+     ]
+    },
+    {
+     "seq": "P0C0S5_HsH2AZ",
+     "score": 17.4,
+     "evalue": 1.8014372388174709e-06,
+     "above_gathering": false,
+     "domains": [
+      [
+       27,
+       91
+      ]
+     ]
+    }
+   ]
+  },
+  "PF13699": {
+   "hmm": "PF13699.13",
+   "name": "eCIS_core",
+   "gathering": 22.0,
+   "hits": [
+    {
+     "seq": "AF_A0A1I2WKQ9",
+     "score": 102.2,
+     "evalue": 5.4572207723369e-33,
+     "above_gathering": true,
+     "domains": [
+      [
+       57,
+       130
+      ],
+      [
+       146,
+       162
+      ],
+      [
+       298,
+       316
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "contig": {
+  "accession": "CFAFJS010000015.1",
+  "length_bp": 52488,
+  "assembly": "GCA_983167995.1",
+  "bioproject": "PRJEB73266",
+  "biosample_tpa": "SAMEA122371820",
+  "organism": "Flavivirga sp.",
+  "cds_features_in_tpa_record": 0,
+  "pyrodigal_orf_count": 35,
+  "pyrodigal_strands": [
+   "+"
+  ],
+  "gene29": {
+   "start": 39631,
+   "end": 41685,
+   "strand": "+",
+   "aa_length": 684,
+   "domains": [
+    {
+     "pfam": "PF13699",
+     "name": "eCIS_core",
+     "score": 36.1,
+     "evalue": 1.0533333094935388e-11,
+     "gathering": 22.0,
+     "above_gathering": true,
+     "domains": [
+      [
+       67,
+       132
+      ],
+      [
+       143,
+       164
+      ]
+     ]
+    }
+   ]
+  },
+  "gene30": {
+   "start": 41761,
+   "end": 43821,
+   "strand": "+",
+   "aa_length": 686,
+   "domains": [
+    {
+     "pfam": "PF13699",
+     "name": "eCIS_core",
+     "score": 36.3,
+     "evalue": 9.033206355789267e-12,
+     "gathering": 22.0,
+     "above_gathering": true,
+     "domains": [
+      [
+       73,
+       138
+      ],
+      [
+       316,
+       336
+      ]
+     ]
+    },
+    {
+     "pfam": "PF00125",
+     "name": "Histone",
+     "score": 32.1,
+     "evalue": 2.0983168868845116e-10,
+     "gathering": 26.4,
+     "above_gathering": true,
+     "domains": [
+      [
+       594,
+       662
+      ]
+     ]
+    }
+   ]
+  },
+  "gene31": {
+   "start": 43879,
+   "end": 46566,
+   "strand": "+",
+   "aa_length": 895,
+   "domains": [
+    {
+     "pfam": "PF13699",
+     "name": "eCIS_core",
+     "score": 36.3,
+     "evalue": 9.298428991177478e-12,
+     "gathering": 22.0,
+     "above_gathering": true,
+     "domains": [
+      [
+       77,
+       142
+      ]
+     ]
+    }
+   ]
+  },
+  "gene30_gc3": {
+   "whole_gene": 0.3115,
+   "nt_1_593": 0.3103,
+   "nt_594_686": 0.3191
+  },
+  "nterm_200aa_identity": {
+   "gene29_vs_gene30": {
+    "matches": 119,
+    "aligned_columns": 187,
+    "identity_pct": 63.6
+   },
+   "gene29_vs_gene31": {
+    "matches": 115,
+    "aligned_columns": 187,
+    "identity_pct": 61.5
+   },
+   "gene30_vs_gene31": {
+    "matches": 114,
+    "aligned_columns": 194,
+    "identity_pct": 58.8
+   }
+  },
+  "structural_genes_above_gathering": {
+   "gene07": [
+    {
+     "pfam": "PF00004",
+     "name": "AAA",
+     "score": 137.3,
+     "evalue": 7.866927449649957e-43,
+     "gathering": 21.2,
+     "above_gathering": true,
+     "domains": [
+      [
+       689,
+       819
+      ],
+      [
+       969,
+       1096
+      ]
+     ]
+    },
+    {
+     "pfam": "PF07728",
+     "name": "AAA_5",
+     "score": 34.4,
+     "evalue": 3.452227667616539e-11,
+     "gathering": 22.0,
+     "above_gathering": true,
+     "domains": [
+      [
+       687,
+       760
+      ],
+      [
+       967,
+       990
+      ]
+     ]
+    },
+    {
+     "pfam": "PF13401",
+     "name": "AAA_22",
+     "score": 35.8,
+     "evalue": 1.5576162668871543e-11,
+     "gathering": 27.0,
+     "above_gathering": true,
+     "domains": [
+      [
+       695,
+       794
+      ],
+      [
+       968,
+       1023
+      ]
+     ]
+    },
+    {
+     "pfam": "PF13604",
+     "name": "AAA_30",
+     "score": 30.7,
+     "evalue": 4.709623876329971e-10,
+     "gathering": 27.0,
+     "above_gathering": true,
+     "domains": [
+      [
+       688,
+       761
+      ],
+      [
+       968,
+       1041
+      ]
+     ]
+    }
+   ],
+   "gene11": [],
+   "gene15": [
+    {
+     "pfam": "PF19266",
+     "name": "CIS_tube",
+     "score": 166.4,
+     "evalue": 7.472468457256996e-52,
+     "gathering": 27.0,
+     "above_gathering": true,
+     "domains": [
+      [
+       5,
+       158
+      ]
+     ]
+    }
+   ],
+   "gene16": [
+    {
+     "pfam": "PF04717",
+     "name": "Phage_base_V",
+     "score": 66.4,
+     "evalue": 4.2188533853101725e-21,
+     "gathering": 23.8,
+     "above_gathering": true,
+     "domains": [
+      [
+       375,
+       449
+      ]
+     ]
+    }
+   ],
+   "gene18": [
+    {
+     "pfam": "PF04965",
+     "name": "GPW_gp25",
+     "score": 61.5,
+     "evalue": 9.803033959101431e-20,
+     "gathering": 27.2,
+     "above_gathering": true,
+     "domains": [
+      [
+       32,
+       121
+      ]
+     ]
+    }
+   ],
+   "gene21": [
+    {
+     "pfam": "PF19268",
+     "name": "CIS_TMP",
+     "score": 314.0,
+     "evalue": 4.287988663479347e-96,
+     "gathering": 27.8,
+     "above_gathering": true,
+     "domains": [
+      [
+       6,
+       300
+      ],
+      [
+       648,
+       697
+      ],
+      [
+       993,
+       1378
+      ]
+     ]
+    }
+   ],
+   "gene22": []
+  },
+  "structural_genes_below_gathering": {
+   "gene07": [
+    {
+     "pfam": "PF13191",
+     "name": "AAA_16",
+     "score": 25.9,
+     "evalue": 2.232304918846537e-08,
+     "gathering": 32.6,
+     "above_gathering": false,
+     "domains": [
+      [
+       691,
+       733
+      ],
+      [
+       969,
+       1006
+      ]
+     ]
+    },
+    {
+     "pfam": "PF13207",
+     "name": "AAA_17",
+     "score": 16.3,
+     "evalue": 1.801519484871954e-05,
+     "gathering": 27.0,
+     "above_gathering": false,
+     "domains": [
+      [
+       691,
+       718
+      ],
+      [
+       912,
+       931
+      ],
+      [
+       972,
+       1008
+      ]
+     ]
+    }
+   ],
+   "gene11": [
+    {
+     "pfam": "PF04984",
+     "name": "Phage_sheath_1",
+     "score": 26.2,
+     "evalue": 1.0996293330481252e-08,
+     "gathering": 31.4,
+     "above_gathering": false,
+     "domains": [
+      [
+       313,
+       410
+      ],
+      [
+       436,
+       456
+      ]
+     ]
+    }
+   ]
+  },
+  "tail_fibre_hits": {},
+  "gene30_sequence": "MLETEKDKKLSLTEAASSKKGTNSHSLILDDNRLEASIQRKQKGGLLDNRTVDQPFQRKENLELGQRANNTGLPDKLKSGIENLSGIDMSATKVHYNSNKPAQLNAYAYAQGSDIHLASGQEKHLPHEAWHVVQQKQGRVIPTIQMKEQVNINDDIGLEKEADVMGEKALAVTAQNRTGNSHLKTPEKFVKSQPAYTINQFNQYPVQRVVNIDDIAKKPLPPTGKDANMIWDEIRIQLLNLSINPYGLKTNYYLPMLKDRTREDDYSTILDFQNAFIKKIADQFKSENDLAEAEKGLPAKNRTKRSVRRFYMARPPWPKEYREQLGARPGDDIRHVVRNATIKRALDYEAEFLRTAGWDESRLLGYYQAMAKAVDAPLKDHSLEEIKAIYHRVYLHLGNLFPGPGAVNQAIGFSSDPITKYGEHLKGQGDTLVREQEVVHTIWSEINSRVKANKTKASKMDPITATRFLKGLDHYQGNLKTFLQNQSALWIHSYGIEKGGQFWVKADEIAQDVIDIGDNFGFDLILASNDNPKVRERHAALIQIEIALQNKKFIPGTGGLGNIFCRFLEVPASLVKGDVMSQDAGLVFPVGRTARLMKQIVKRKGIGLAKKKSRIRVGAGAPIYMAGVLEYITAELVELAGNEADNRGSKRITEQDLLSAVKKDSELNQLLHEAVKEVEEEDSSDL"
+ },
+ "af3_template_free": {
+  "n_models": 15,
+  "n_jobs": 3,
+  "template_records_per_model_cif": {
+   "fold_cis270_duganella_h2a_core_monomer_model_0.cif": 0,
+   "fold_cis270_duganella_h2a_core_monomer_model_1.cif": 0,
+   "fold_cis270_duganella_h2a_core_monomer_model_2.cif": 0,
+   "fold_cis270_duganella_h2a_core_monomer_model_3.cif": 0,
+   "fold_cis270_duganella_h2a_core_monomer_model_4.cif": 0,
+   "fold_cis270_duganella_h2a_core_xenh2b_complex_model_0.cif": 0,
+   "fold_cis270_duganella_h2a_core_xenh2b_complex_model_1.cif": 0,
+   "fold_cis270_duganella_h2a_core_xenh2b_complex_model_2.cif": 0,
+   "fold_cis270_duganella_h2a_core_xenh2b_complex_model_3.cif": 0,
+   "fold_cis270_duganella_h2a_core_xenh2b_complex_model_4.cif": 0,
+   "fold_cis270_h2a_shuffled_xenh2b_decoy_model_0.cif": 0,
+   "fold_cis270_h2a_shuffled_xenh2b_decoy_model_1.cif": 0,
+   "fold_cis270_h2a_shuffled_xenh2b_decoy_model_2.cif": 0,
+   "fold_cis270_h2a_shuffled_xenh2b_decoy_model_3.cif": 0,
+   "fold_cis270_h2a_shuffled_xenh2b_decoy_model_4.cif": 0
+  },
+  "template_record_total": 0,
+  "template_dirs": [],
+  "msa_dirs_present": [
+   "af3_h2a_core_monomer",
+   "af3_h2a_xenh2b_complex",
+   "af3_h2a_shuffled_decoy"
+  ],
+  "job_checks": [
+   {
+    "job": "monomer",
+    "job_request_file": "fold_cis270_duganella_h2a_core_monomer_job_request.json",
+    "name_matches_input": true,
+    "seed_matches_expected": true,
+    "seed": [
+     "270001"
+    ],
+    "useStructureTemplate": [
+     false
+    ],
+    "all_useStructureTemplate_false": true,
+    "sequences_identical_to_input": true,
+    "chain_lengths": [
+     106
+    ],
+    "counts": [
+     1
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+   },
+   {
+    "job": "complex",
+    "job_request_file": "fold_cis270_duganella_h2a_core_xenh2b_complex_job_request.json",
+    "name_matches_input": true,
+    "seed_matches_expected": true,
+    "seed": [
+     "270002"
+    ],
+    "useStructureTemplate": [
+     false,
+     false
+    ],
+    "all_useStructureTemplate_false": true,
+    "sequences_identical_to_input": true,
+    "chain_lengths": [
+     106,
+     126
+    ],
+    "counts": [
+     1,
+     1
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+   },
+   {
+    "job": "decoy",
+    "job_request_file": "fold_cis270_h2a_shuffled_xenh2b_decoy_job_request.json",
+    "name_matches_input": true,
+    "seed_matches_expected": true,
+    "seed": [
+     "270003"
+    ],
+    "useStructureTemplate": [
+     false,
+     false
+    ],
+    "all_useStructureTemplate_false": true,
+    "sequences_identical_to_input": true,
+    "chain_lengths": [
+     106,
+     126
+    ],
+    "counts": [
+     1,
+     1
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+   }
+  ]
+ },
+ "decoy_sequence": {
+  "length": 106,
+  "same_length_as_true_core": true,
+  "identical_positions": 7,
+  "identity_pct": 6.6,
+  "same_amino_acid_composition": true,
+  "position1_fixed_E": true,
+  "chainB_identical_to_complex_job": true,
+  "decoy_sequence": "EYANVAVVLDHRDDDPARRRQPEGTNGEVADDYRAPLSGLPFLRAAAERVNHPLLLGRFYVIAELSMGLLEGLDGEKGATQLPLALAPLGVKHAARVARQVQPTEQ"
+ },
+ "checks": {
+  "conjecture_v1_open": true,
+  "uniprot_deleted": true,
+  "refseq_active_and_identical": true,
+  "afdb_four_h2a_templates": true,
+  "afdb_tm_vs_1kx5_C_0.811": true,
+  "contig_52488bp_35orfs": true,
+  "gene30_pf13699_pf00125": true,
+  "af3_zero_template_records": true,
+  "af3_no_template_dir": true,
+  "af3_15_models_3_jobs": true,
+  "decoy_shuffle_ok": true,
+  "af3_job_checks_all_true": true,
+  "prior_audits_zero": true
+ }
+}

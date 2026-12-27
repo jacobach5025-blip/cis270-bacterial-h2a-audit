@@ -1,0 +1,26 @@
+[
+ {
+  "name": "CIS270_h2a_shuffled_xenh2b_decoy",
+  "modelSeeds": [
+   "270003"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "EYANVAVVLDHRDDDPARRRQPEGTNGEVADDYRAPLSGLPFLRAAAERVNHPLLLGRFYVIAELSMGLLEGLDGEKGATQLPLALAPLGVKHAARVARQVQPTEQ",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "MPEPAKSAPAPKKGSKKAVTKTQKKDGKKRRKSRKESYAIYVYKVLKQVHPDTGISSKAMSIMNSFVNDVFERIAGEASRLAHYNKRSTITSREIQTAVRLLLPGELAKHAVSEGTKAVTKYTSAK",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ],
+  "dialect": "alphafoldserver",
+  "version": 3
+ }
+]

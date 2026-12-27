@@ -1,0 +1,43 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This licence applies to the manuscript (MANUSCRIPT.md, MANUSCRIPT_KO.pdf), the
+derived results (results/), the figures (figures/) and the AF3 input JSON files
+(inputs/) to the extent they are authored works of the author.
+
+Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0, 2026-12-27.
+업데이트: 2026-12-27 16:15 KST
+
+You are free to:
+  • Share — copy and redistribute the material in any medium or format
+  • Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially
+
+Under the following terms:
+  • Attribution — You must give appropriate credit, provide a link to the
+    licence, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor
+    endorses you or your use.
+  • No additional restrictions — You may not apply legal terms or
+    technological measures that legally restrict others from doing anything
+    the licence permits.
+
+No warranties are given. The full legal text of CC BY 4.0 is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+AlphaFold Server output (summary confidence metrics, PAE-derived statistics,
+pLDDT, distances, contacts, TM comparisons and interface statistics from the
+three completed jobs: H2A core monomer, seed 270001; H2A core + Xenopus H2B
+P02281, seed 270002; shuffled H2A decoy + Xenopus H2B, seed 270003; 15 models)
+is NOT relicensed here: it remains subject to the AlphaFold Server Output Terms
+of Use (terms_of_use.md / https://alphafoldserver.com/output-terms). Public
+database records (UniProt, UniParc, NCBI RefSeq, NCBI Datasets, InterPro/Pfam,
+AlphaFold DB, RCSB PDB 1KX5) and the prior work cited remain subject to their
+own providers' terms (see NOTICE.md).
+
+Suggested attribution:
+  Gilboda (@gilboda1), Ph.D. "Template-free AlphaFold 3 audit of a deep-sea
+  bacterial CIS histone H2A fusion (Claude Conjecture #270): AFDB template
+  circularity, a 15-model AF3 test (monomer 106 aa, H2A–H2B complex and a
+  composition-matched shuffled decoy), and a scoped prior-audit ledger."
+  Version 1.0.0, 2026-12-27 (업데이트: 2026-12-27 16:15 KST). Local preprint
+  package (local build pending release / DOI pending); ORCID 0009-0007-7658-6561.
