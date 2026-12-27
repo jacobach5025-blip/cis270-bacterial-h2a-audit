@@ -1,14 +1,15 @@
 # Template-free AlphaFold 3 audit of a deep-sea bacterial CIS histone H2A fusion (Claude Conjecture #270): AFDB template circularity, a 15-model AF3 test (monomer 106 aa, H2A–H2B complex and a composition-matched shuffled decoy), and a scoped prior-audit ledger
 
-**업데이트: 2026-12-27 16:15 KST** · **Version 1.0.0 — local build pending release / DOI pending** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**
+**업데이트: 2026-12-27 16:45 KST** · **Version 1.0.0 — published (Release v1.0.0 · Zenodo record 25679399)** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**
 
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+**DOI:** [10.5281/zenodo.25679399](https://doi.org/10.5281/zenodo.25679399) (v1.0.0 Version DOI; Concept DOI [10.5281/zenodo.25679398](https://doi.org/10.5281/zenodo.25679398); Zenodo record <https://zenodo.org/records/25679399>)
 **Conjecture audited:** Claude Conjecture #270, *"A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein"*, Version 1, released 2026-12-17T16:21:40Z, <https://conjectures.claude.com/genome-gazing/270> (status `conjecture`, Open; page `content_sha256 d18951086a9534d358b17b915ca0f70fcd14eddf8db51175dedfdd4c8c8a7449`).
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AF3-derived data under the AlphaFold Server Output Terms of Use (`terms_of_use.md`).
 
 > **AlphaFold Server Output Terms of Use** apply to all AF3-derived numbers and figures (<https://alphafoldserver.com/output-terms>). No AF3 coordinates (mmCIF), full-data JSON, PAE matrices or MSAs are redistributed in this package. Only derived statistics (scores, distances, contacts, residue lists, TM-scores, RMSDs) are reported.
 
-> **Honest-scope notice (업데이트: 2026-12-27 16:15 KST).** In the public indexes searched on 2026-12-27 (Zenodo snapshot, GitHub repository/issue search, Europe PMC, OpenAlex, Crossref, PostPrint, cached general web, hub snapshots) **no dedicated prior independent audit of Conjecture #270 was found (0 teams)**; this is a statement about those indexes only (X was not searched — **[미확인]**) and is **not a priority claim**. The conjecture's large-scale numbers (94 relatives / 9 H2A cores / 3 phyla; 66,725,340 AFDB chains / 4,528 C-terminal DUF4157 screen; 7-core surface conservation; clam-shell copies) were **not reproduced [미확인]**. No wet-lab experiment was performed: in vitro and in vivo CIS loading, H2B binding and chromatin function remain **untested**. The three AF3 jobs are template-free at the *input* level only (`useStructureTemplate: false`, 0 template records); AF3 uses MSAs and its weights can retain parametric memory. All models of a job share **one seed** (not independent replicates). The shuffled decoy is **unfolded**, so a **folded non-H2A histone-fold control (H3/H4/bacterial histone) remains unrun**.
+> **Honest-scope notice (업데이트: 2026-12-27 16:45 KST).** In the public indexes searched on 2026-12-27 (Zenodo snapshot, GitHub repository/issue search, Europe PMC, OpenAlex, Crossref, PostPrint, cached general web, hub snapshots) **no dedicated prior independent audit of Conjecture #270 was found (0 teams)**; this is a statement about those indexes only (X was not searched — **[미확인]**) and is **not a priority claim**. The conjecture's large-scale numbers (94 relatives / 9 H2A cores / 3 phyla; 66,725,340 AFDB chains / 4,528 C-terminal DUF4157 screen; 7-core surface conservation; clam-shell copies) were **not reproduced [미확인]**. No wet-lab experiment was performed: in vitro and in vivo CIS loading, H2B binding and chromatin function remain **untested**. The three AF3 jobs are template-free at the *input* level only (`useStructureTemplate: false`, 0 template records); AF3 uses MSAs and its weights can retain parametric memory. All models of a job share **one seed** (not independent replicates). The shuffled decoy is **unfolded**, so a **folded non-H2A histone-fold control (H3/H4/bacterial histone) remains unrun**.
 
 ---
 
@@ -33,8 +34,9 @@
 | Title | Template-free AlphaFold 3 audit of a deep-sea bacterial CIS histone H2A fusion (Claude Conjecture #270): AFDB template circularity, a 15-model AF3 test (monomer 106 aa, H2A–H2B complex and a composition-matched shuffled decoy), and a scoped prior-audit ledger |
 | Author | Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 |
 | Version · resource type | v1.0.0 · Preprint (computational; not peer reviewed; no wet-lab data) |
-| Status | Local preprint package — **local build pending release / DOI pending** (no GitHub push, no Release, no Zenodo upload, no email) |
-| Update stamp | 업데이트: 2026-12-27 16:15 KST |
+| DOI | [10.5281/zenodo.25679399](https://doi.org/10.5281/zenodo.25679399) (v1.0.0 Version DOI) · [10.5281/zenodo.25679398](https://doi.org/10.5281/zenodo.25679398) (Concept DOI) |
+| Status | Public preprint — GitHub [jacobach5025-blip/cis270-bacterial-h2a-audit](https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit), Release `v1.0.0` (id 499295372); Zenodo record [25679399](https://zenodo.org/records/25679399) (v1.0.0; Preprint) |
+| Update stamp | 업데이트: 2026-12-27 16:45 KST |
 | Data date | 2026-12-27 (KST): 3 AF3 jobs × 5 models = **15 models**; UniProt/UniParc/RefSeq; AlphaFold DB v6; RCSB PDB 1KX5; NCBI GenBank `CFAFJS010000015.1`; Pfam HMMs |
 | AF3 jobs | MONO seed 270001 (106 aa); COMPLEX seed 270002 (106 + 126 aa); DECOY seed 270003 (shuffled 106 aa + 126 aa); all `useStructureTemplate: false`; 0 template records |
 | Licence | Code MIT (`LICENSE`) · manuscript/tables/figures CC BY 4.0 (`LICENSE-DATA`) · AF3-derived data: AlphaFold Server Output Terms of Use (`terms_of_use.md`) |
@@ -44,7 +46,7 @@
 
 | Version | Date · update stamp | Change |
 | --- | --- | --- |
-| v1.0.0 | 2026-12-27 · 업데이트: 2026-12-27 16:15 KST | First local build: Phase 1 re-verification (`scripts/00_verify_phase1.py` → `results/phase1_verification.json`); 15-model template-free AF3 analysis, 3 jobs × 5 models, incl. composition-matched shuffled decoy (`scripts/01_analyze_af3_15models.py` → `results/af3_15model_table.csv/.json`, `af3_summary.json`, `verified_numbers.json`); Figures 1–5 (300 dpi PNG + PDF); `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE`, `LICENSE-DATA`, `terms_of_use.md`; local git single commit. |
+| v1.0.0 | 2026-12-27 · 업데이트: 2026-12-27 16:45 KST | First local build: Phase 1 re-verification (`scripts/00_verify_phase1.py` → `results/phase1_verification.json`); 15-model template-free AF3 analysis, 3 jobs × 5 models, incl. composition-matched shuffled decoy (`scripts/01_analyze_af3_15models.py` → `results/af3_15model_table.csv/.json`, `af3_summary.json`, `verified_numbers.json`); Figures 1–5 (300 dpi PNG + PDF); `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE`, `LICENSE-DATA`, `terms_of_use.md`; local git single commit. |
 
 ---
 
@@ -326,4 +328,4 @@ Conjecture #270 identifies a genuine H2A-core fusion cargo in a deep-sea CIS loc
 
 Raw AF3 outputs (mmCIF, full-data JSON, PAE matrices, MSAs) are **not** redistributed (AlphaFold Server Output Terms of Use); the analysis scripts default to `../../../research/cis-h2a-270` (`--research-root` to override).
 
-**업데이트: 2026-12-27 16:15 KST** · v1.0.0 · local build pending release / DOI pending · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561
+**업데이트: 2026-12-27 16:45 KST** · v1.0.0 · published preprint · Version DOI 10.5281/zenodo.25679399 (Concept DOI 10.5281/zenodo.25679398) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

@@ -1,11 +1,11 @@
 # NOTICE — provenance, attribution, terms and scope
 
-**업데이트: 2026-12-27 16:15 KST** · **Version 1.0.0 — local build pending release / DOI pending** · Author: **Gilboda (@gilboda1), Ph.D.** · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
-**Status:** local preprint package — **local build pending release / DOI pending** (no GitHub push, no Release, no Zenodo upload, no email).
+**업데이트: 2026-12-27 16:45 KST** · **Version 1.0.0 — published (Release v1.0.0 · Zenodo record 25679399)** · Author: **Gilboda (@gilboda1), Ph.D.** · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+**Status:** public preprint — GitHub [jacobach5025-blip/cis270-bacterial-h2a-audit](https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit) (Release [`v1.0.0`](https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit/releases/tag/v1.0.0), id 499295372) · Zenodo record [25679399](https://zenodo.org/records/25679399) (v1.0.0 Version DOI [10.5281/zenodo.25679399](https://doi.org/10.5281/zenodo.25679399); Concept DOI [10.5281/zenodo.25679398](https://doi.org/10.5281/zenodo.25679398); resource type Preprint)
 
 ## 1. What this package is
 
-A computational preprint package that independently audits **Claude Conjecture #270** (*"A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein"*, Version 1, 2026-12-17T16:21:40Z, <https://conjectures.claude.com/genome-gazing/270>) [1]. It re-verifies the locus, cargo-domain, profile and accession facts from primary records, documents that the conjecture's AlphaFold DB structure evidence is **template-circular** (four H2A/macroH2A templates), and reports **three template-free AlphaFold Server (AF3) jobs × 5 models = 15 models**: the 106-aa H2A core monomer (seed 270001); the H2A core + *Xenopus* H2B P02281 complex (seed 270002); and a **composition-matched shuffled H2A decoy** + the same H2B (seed 270003).
+A public, computational preprint package that independently audits **Claude Conjecture #270** (*"A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein"*, Version 1, 2026-12-17T16:21:40Z, <https://conjectures.claude.com/genome-gazing/270>) [1]. It re-verifies the locus, cargo-domain, profile and accession facts from primary records, documents that the conjecture's AlphaFold DB structure evidence is **template-circular** (four H2A/macroH2A templates), and reports **three template-free AlphaFold Server (AF3) jobs × 5 models = 15 models**: the 106-aa H2A core monomer (seed 270001); the H2A core + *Xenopus* H2B P02281 complex (seed 270002); and a **composition-matched shuffled H2A decoy** + the same H2B (seed 270003).
 
 It is **not peer reviewed**, contains **no wet-lab data**, and is **not medical advice**.
 
@@ -54,4 +54,4 @@ The analysis scripts, tables, figures and manuscript were prepared by an AI rese
 - AF3-derived data: AlphaFold Server Output Terms of Use (`terms_of_use.md`).
 - Public database records and prior work remain under their own providers' terms.
 
-**업데이트: 2026-12-27 16:15 KST** · v1.0.0 · local build pending release / DOI pending · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561
+**업데이트: 2026-12-27 16:45 KST** · v1.0.0 · published preprint · Version DOI 10.5281/zenodo.25679399 (Concept DOI 10.5281/zenodo.25679398) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

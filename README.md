@@ -1,7 +1,12 @@
-# #270 심해 세균 CIS 히스톤 H2A 융합 — 템플릿-프리 AlphaFold 3 15모델 프리프린트 패키지 (A0A1I2WKQ9 549–654 단량체 + Xenopus H2B 복합체 + 조성 동일 셔플 대조군)
+# #270 심해 세균 CIS 히스톤 H2A 융합 — 템플릿-프리 AlphaFold 3 15모델 프리프린트 패키지 (A0A1I2WKQ9 549–654 단량체 + Xenopus H2B 복합체 + 조성 동일 셔플 대조군) (v1.0.0 공개 프리프린트; Zenodo Version DOI 10.5281/zenodo.25679399; Concept DOI 10.5281/zenodo.25679398)
 
-**업데이트: 2026-12-27 16:15 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **로컬 프리프린트 패키지 (local build pending release / DOI pending; 원격 push·Release·Zenodo·이메일 없음)**
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25679399-brightgreen.svg)](https://doi.org/10.5281/zenodo.25679399)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25679398-blue.svg)](https://doi.org/10.5281/zenodo.25679398)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7658--6561-A6CE39.svg)](https://orcid.org/0009-0007-7658-6561)
+
+**업데이트: 2026-12-27 16:45 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **v1.0.0 Version DOI: [10.5281/zenodo.25679399](https://doi.org/10.5281/zenodo.25679399)** · **Concept DOI: [10.5281/zenodo.25679398](https://doi.org/10.5281/zenodo.25679398)** (all versions)
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+**Status:** public preprint — GitHub [jacobach5025-blip/cis270-bacterial-h2a-audit](https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit) · Release [`v1.0.0`](https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit/releases/tag/v1.0.0) (id 499295372) · Zenodo record [25679399](https://zenodo.org/records/25679399) (v1.0.0, Preprint)
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AF3-derived data under AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 **English manuscript:** [`MANUSCRIPT.md`](MANUSCRIPT.md) · **Korean PDF:** [`MANUSCRIPT_KO.pdf`](MANUSCRIPT_KO.pdf)
 
@@ -100,3 +105,7 @@ Requirements: Python 3.12, numpy, pandas, matplotlib, biopython, reportlab, pymu
 ## 5. 한 단락 요약
 
 #270은 **진짜 H2A core가 DUF4157 eCIS core의 C-말단에 융합**(gene30, 686 aa; PF13699 73–138 + PF00125 594–662)되어 있다는 서열 주장은 지지됩니다. 그러나 원문의 AFDB v6 구조 증거(TM 0.81)는 **4개 H2A 템플릿을 쓴 순환 증거**이며 `A0A1I2WKQ9`는 현재 UniProtKB에서 DELETED입니다(RefSeq `WP_090445769.1` active). 템플릿을 끈 15모델 AF3 시험에서 106-aa core는 H2A fold로 접히고(TM 0.737–0.777 to 1KX5 C; 히스톤 중 5/5 1위), Xenopus H2B와 함께면 **표준 H2A–H2B 이합체 계면**을 만듭니다(ipTM 0.78–0.79; PAE min 0.81–0.82 Å; AB–CD TM 0.759–0.766; 1KX5 계면 잔기 82–84 %/97–100 % 회복; 페어링 시 pLDDT +0.48~+1.63). 조성 동일 셔플 대조군은 풀려서 인터페이스를 잃습니다(ipTM 0.14–0.23; pLDDT 35–39; PAE min 9.6–12.0 Å). 이는 **가설 생성용 구조 결과**이지 cargo 적재·H2B 결합·염색질 작용의 증거가 아닙니다 — 실험 검증, 접힌 비-H2A 히스톤 대조군, 다중 seed, 원문 대규모 census 재현이 남아 있습니다.
+
+---
+
+**Suggested citation:** Gilboda (@gilboda1), Ph.D. *Template-free AlphaFold 3 audit of a deep-sea bacterial CIS histone H2A fusion (Claude Conjecture #270): AFDB template circularity, a 15-model AF3 test (monomer 106 aa, H2A–H2B complex and a composition-matched shuffled decoy), and a scoped prior-audit ledger.* Version 1.0.0, 2026-12-27 (업데이트: 2026-12-27 16:45 KST). Zenodo v1.0.0 Version DOI [10.5281/zenodo.25679399](https://doi.org/10.5281/zenodo.25679399) (Concept DOI [10.5281/zenodo.25679398](https://doi.org/10.5281/zenodo.25679398); record <https://zenodo.org/records/25679399>); GitHub Release v1.0.0 (<https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit/releases/tag/v1.0.0>); ORCID 0009-0007-7658-6561.

@@ -4,8 +4,8 @@ This licence applies to the manuscript (MANUSCRIPT.md, MANUSCRIPT_KO.pdf), the
 derived results (results/), the figures (figures/) and the AF3 input JSON files
 (inputs/) to the extent they are authored works of the author.
 
-Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0, 2026-12-27.
-업데이트: 2026-12-27 16:15 KST
+Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0 (published), 2026-12-27.
+업데이트: 2026-12-27 16:45 KST
 
 You are free to:
   • Share — copy and redistribute the material in any medium or format
@@ -39,5 +39,7 @@ Suggested attribution:
   bacterial CIS histone H2A fusion (Claude Conjecture #270): AFDB template
   circularity, a 15-model AF3 test (monomer 106 aa, H2A–H2B complex and a
   composition-matched shuffled decoy), and a scoped prior-audit ledger."
-  Version 1.0.0, 2026-12-27 (업데이트: 2026-12-27 16:15 KST). Local preprint
-  package (local build pending release / DOI pending); ORCID 0009-0007-7658-6561.
+  Version 1.0.0 (published), 2026-12-27 (업데이트: 2026-12-27 16:45 KST).
+  GitHub Release v1.0.0; Zenodo v1.0.0 Version DOI 10.5281/zenodo.25679399
+  (Concept DOI 10.5281/zenodo.25679398; Zenodo record 25679399);
+  ORCID 0009-0007-7658-6561.

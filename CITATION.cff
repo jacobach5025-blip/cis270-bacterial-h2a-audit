@@ -1,7 +1,7 @@
-# 업데이트: 2026-12-27 16:15 KST
-# Status: local build pending release / DOI pending (no push, no Release, no Zenodo record yet)
+# 업데이트: 2026-12-27 16:45 KST
+# Status: published preprint — GitHub Release v1.0.0 (id 499295372) · Zenodo record 25679399 (v1.0.0; resource type Preprint) · Version DOI 10.5281/zenodo.25679399 · Concept DOI 10.5281/zenodo.25679398
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record and the prior work it builds on (Claude Conjecture #270, Version 1, 2026-12-17, https://conjectures.claude.com/genome-gazing/270; NCBI RefSeq WP_090445769.1; AlphaFold DB AF-A0A1I2WKQ9-F1 v6; PDB 1KX5; GenBank CFAFJS010000015.1). This v1.0.0 is a local build pending release / DOI pending."
+message: "If you use this manuscript, dataset or code, please cite this record and the prior work it builds on (Claude Conjecture #270, Version 1, 2026-12-17, https://conjectures.claude.com/genome-gazing/270; NCBI RefSeq WP_090445769.1; AlphaFold DB AF-A0A1I2WKQ9-F1 v6; PDB 1KX5; GenBank CFAFJS010000015.1). This v1.0.0 is a published preprint (Version DOI 10.5281/zenodo.25679399; Concept DOI 10.5281/zenodo.25679398; Zenodo record https://zenodo.org/records/25679399; GitHub Release v1.0.0)."
 type: software
 title: "Template-free AlphaFold 3 audit of a deep-sea bacterial CIS histone H2A fusion (Claude Conjecture #270): AFDB template circularity, a 15-model AF3 test (monomer 106 aa, H2A-H2B complex and a composition-matched shuffled decoy), and a scoped prior-audit ledger"
 abstract: >-
@@ -42,8 +42,9 @@ abstract: >-
   shuffled decoy is unfolded and is not that control); reproduction of the conjecture's large-scale statistics
   (94 relatives / 9 H2A cores / 3 phyla; 66,725,340 AFDB chains / 4,528 C-terminal DUF4157 screen; 7-core surface
   conservation; clam-shell copies; read-pair bridging); independence of the five models of a job (single seed
-  each); removal of parametric memory by useStructureTemplate: false. A local preprint build pending release /
-  DOI pending; no wet-lab data; not peer reviewed; not medical advice.
+  each); removal of parametric memory by useStructureTemplate: false. Published preprint (v1.0.0; Version DOI
+  10.5281/zenodo.25679399; Concept DOI 10.5281/zenodo.25679398; Zenodo record 25679399; GitHub Release v1.0.0);
+  no wet-lab data; not peer reviewed; not medical advice.
 authors:
   - name: "Gilboda (@gilboda1), Ph.D."
     alias: gilboda1
@@ -79,6 +80,26 @@ keywords:
   - PAE
   - pLDDT
   - TM-align
+# v1.0.0 (this version) — Version DOI: 10.5281/zenodo.25679399 — Concept DOI (all versions): 10.5281/zenodo.25679398 — Zenodo record (v1.0.0): https://zenodo.org/records/25679399 — GitHub: https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit — Release v1.0.0 (id 499295372): https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit/releases/tag/v1.0.0 — 업데이트: 2026-12-27 16:45 KST
+doi: "10.5281/zenodo.25679399"
+url: "https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25679399"
+    description: "Version DOI of v1.0.0 (this version; Zenodo record 25679399, resource type Preprint)"
+  - type: doi
+    value: "10.5281/zenodo.25679398"
+    description: "Concept DOI (all versions; resolves to the latest version, v1.0.0)"
+  - type: url
+    value: "https://zenodo.org/records/25679399"
+    description: "Zenodo record (v1.0.0; Preprint)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit/releases/tag/v1.0.0"
+    description: "GitHub Release v1.0.0 (id 499295372)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit"
+    description: "GitHub repository"
+# Related records: Claude Conjecture #270 https://conjectures.claude.com/genome-gazing/270
 references:
   - type: article
     title: "Claude Conjectures — Conjecture #270: A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein (Version 1, 2026-12-17)"
@@ -118,4 +139,4 @@ references:
     start: 2302
     end: 2309
     year: 2005
-# 업데이트: 2026-12-27 16:15 KST · local build pending release / DOI pending · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561
+# 업데이트: 2026-12-27 16:45 KST · v1.0.0 published (Version DOI 10.5281/zenodo.25679399; Concept DOI 10.5281/zenodo.25679398) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561
